@@ -1,0 +1,38 @@
+
+#purple {
+    color: purple;
+    font-family: "Instrument Serif", serif;
+    font-weight: 500;
+    font-style: italic;
+}
+
+
+#turquoise {
+    color: turquoise;
+    font-family: "Instrument Serif", serif;
+    font-weight: 500;
+    font-style: italic;
+    
+}
+
+#gold {
+    color: gold;
+    font-family: "Instrument Serif", serif;
+    font-weight: 500;
+    font-style: italic;
+}
+
+.color-title {
+    font-size: 20px;
+    font-family: "Instrument Serif", serif;
+    font-weight: 500;
+    font-style: italic;
+}
+
+html {
+    font-size: 20px;
+}
+
+.games {
+    text-align: center;
+}
